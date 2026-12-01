@@ -1,0 +1,49 @@
+{
+ "zh": [
+  {
+   "text": "风急雨初晴，月色侵香冷。独自寒威醉却回，此恨无怀道。不见长安道。若是归来去。若趁西湖见暮来，此意无寻处。",
+   "en": "The wind is blowing and the rain is beginning to clear, and the moonlight is fragrant and cold.\nAlone in the cold and drunk, I come back, this hatred has no meaning.\nChang'an Road is missing. If you come back.\nIf you take advantage of the West Lake to see dusk, this idea will be nowhere to be found.",
+   "label": "Poem C1 · 卜算子 (generated sample #5 of the 9 that fit the pattern)",
+   "lines": [
+    "风急雨初晴，月色侵香冷。",
+    "独自寒威醉却回，此恨无怀道。",
+    "不见长安道。若是归来去。",
+    "若趁西湖见暮来，此意无寻处。"
+   ]
+  },
+  {
+   "text": "一以一番花，又是花前处。不见梅花信自生，人世无人静。云里不成春，一霎清霜影。欲去年时独自眠，又怕归时早。",
+   "en": "Once there are flowers, there are flowers in front of them again.\nIf you don't see the plum blossoms, you will be born by yourself, and there will be no one in the world.\nThere is no spring in the clouds, and there is a clear frost shadow in an instant.\nI wanted to sleep alone last year, but I was afraid that I would return home too early.",
+   "label": "Poem C2 · 卜算子 (generated sample #6 of the 9 that fit the pattern)",
+   "lines": [
+    "一以一番花，又是花前处。",
+    "不见梅花信自生，人世无人静。",
+    "云里不成春，一霎清霜影。",
+    "欲去年时独自眠，又怕归时早。"
+   ]
+  },
+  {
+   "text": "凉气渐轻烟，月色侵云冷。门外朱颜未老时，不见黄花影。只是不因缘，此意无难省。一纸西湖一片时，不借春风入。",
+   "en": "The cool air gradually becomes lighter, and the moonlight penetrates the cold clouds.\nWhen the beauty outside the door is not old, there is no shadow of yellow flowers.\nIt's just that there is no cause and condition, so this meaning is not difficult to understand.\nWhen the West Lake is a piece of paper, don't take advantage of the spring breeze.",
+   "label": "Poem C3 · 卜算子 (generated sample #9 of the 9 that fit the pattern)",
+   "lines": [
+    "凉气渐轻烟，月色侵云冷。",
+    "门外朱颜未老时，不见黄花影。",
+    "只是不因缘，此意无难省。",
+    "一纸西湖一片时，不借春风入。"
+   ]
+  }
+ ],
+ "bn": [
+  {
+   "text": "বৃষ্টি\n\nআকাশ পিচ্ছে আজো দেখতে মানবের অনুভবে,\nমেঘের রাঙা সারা তরণীরে মাংস যায়\nএকদিন ভুলি পায় হতে তুই গানে\nকী মহামন্দি দেখি আমার আমার দু’টি কাছে\nপ্রত্যহ তা তো লেখাই আমার আমার পর্যন্ত মনে\nআমার কাছে দ্বার\nআদরে হাজার দুপুর পাখি,\nতোমার কাছে আমি কিছু জানে না কেমন\nআজ সে বাঁশি, প্রিয় দেখেছিলাম\nবহিয়া যাওয়া মালা কোনোদিন তোমার দোলা।",
+   "en": "Rain\n\nThe sky is still visible in the human feeling,\nFlesh goes all over the clouds\nOne day you forget to sing\nWhat Great Depression I see near me\nEvery day I write it in my mind\ndoor to me\nA thousand afternoon birds in love,\nI don't know anything about you\nI saw that flute today, my dear\nMissing garland is your swing.",
+   "label": "Poem B1 · title given: “বৃষ্টি”"
+  },
+  {
+   "text": "নদী\n\nগর্ব রোদের মাঝে মাঠে প্রেমে কিছু পায়,\nআঁধার বাঁধে গোপনে না মানুষ আলোক ।\nবাঁচায় বেশ সেনারী অধীন করেছি\nসহসা করিলা রবি বলে\nপ্রতীক্ষা তাহার মেখে আছে গান গায় মানুষের কর্মলবিষা\nস্বপ্ন ভালোবাসিয়া যাতে রাখতে পারিনি বিশীর্ণ হর্ষণ করে\nবিবাক ক্ষেত করি চুলে নিয়ে থাকি\nবহুদূরে ক্ষামের ভাবনায়",
+   "en": "River\n\nPride finds something in the field of love in the sun,\nDarkness is not hidden, but people are light.\nI have been under a lot of army in Bachay\nSays Karila Ravi\nWaiting for him sings the karma of people\nI couldn't keep my dreams because I was so angry\nI take it in my hair\nThinking far away",
+   "label": "Poem B2 · title given: “নদী”"
+  }
+ ]
+}
